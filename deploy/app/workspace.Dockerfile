@@ -1,7 +1,7 @@
 FROM caddy:2.7-builder AS caddy-builder
 
 RUN xcaddy build \
-    --with github.com/baldinof/caddy-supervisor \
+    --with github.com/baldinof/caddy-supervisor@v0.6.0 \
     --with github.com/caddyserver/cache-handler@v0.12.0
 
 FROM php:8.2-fpm-alpine
